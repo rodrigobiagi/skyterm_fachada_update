@@ -1,5 +1,9 @@
 # Histórico de distribuição
 
+## 0.32.5 — 28/11/2026
+
+Etiquetas T1/T2/T3 com títulos laterais e seleção da projeção correspondente; aprovação em lote acima da decisão individual, cores e mensagens distintas; seletor de pares alinhado com distinção de nomes repetidos. A lista de inspeções esclarece fotos de referência. Validado nos temas claro e escuro, com preservação da geometria e revisão técnica. Manuais e Ajuda integral sincronizados. Atualização e recuperação desde 0.32.4 nas duas edições, incrementais assinados e integridade conferida. Algoritmo de alinhamento e modelos de detecção inalterados.
+
 ## 0.32.4 — 2026-11-28
 
 - Alternativa de alinhamento por contornos estruturais com hipótese de escala EXIF, controle de ambiguidade e correspondências reservadas. Não substitui calibração ou aprovação técnica.
