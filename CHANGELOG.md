@@ -1,5 +1,9 @@
 # Histórico de distribuição
 
+## 0.32.6 — 29/11/2026
+
+Padronização semântica de botões e fluxo de sugestões da IA; lupa livre nos editores; seleção filtrada e ações em lote nas fotos, com confirmação, progresso e proteção contra alterações concorrentes. Reprocessamento sem duplicar pares na edição Standard. Temas claro/escuro, manuais e Ajuda sincronizados. Atualização e recuperação integrais desde 0.32.5 nas duas edições; incrementais assinados e integridade conferida.
+
 ## 0.32.5 — 28/11/2026
 
 Etiquetas T1/T2/T3 com títulos laterais e seleção da projeção correspondente; aprovação em lote acima da decisão individual, cores e mensagens distintas; seletor de pares alinhado com distinção de nomes repetidos. A lista de inspeções esclarece fotos de referência. Validado nos temas claro e escuro, com preservação da geometria e revisão técnica. Manuais e Ajuda integral sincronizados. Atualização e recuperação desde 0.32.4 nas duas edições, incrementais assinados e integridade conferida. Algoritmo de alinhamento e modelos de detecção inalterados.
