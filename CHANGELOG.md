@@ -1,5 +1,9 @@
 # Histórico de distribuição
 
+## 0.32.7 — 30/11/2026
+
+Traçados contínuos e segmentação térmica adaptativa nas novas análises Standard; alinhamento estrutural complementar nas duas edições, preservando critérios de qualidade, geometrias humanas e aprovação técnica. Em 13 pares reais, alinhamentos aceitos passaram de 5 para 6; ajuste manual continua necessário nos demais. A amostra RGB ainda não demonstra ganho geral de precisão. Temas claro/escuro, manuais e Ajuda conferidos. Atualização e recuperação integrais desde 0.32.6 e integridade/assinaturas dos incrementais verificadas.
+
 ## 0.32.6 — 29/11/2026
 
 Padronização semântica de botões e fluxo de sugestões da IA; lupa livre nos editores; seleção filtrada e ações em lote nas fotos, com confirmação, progresso e proteção contra alterações concorrentes. Reprocessamento sem duplicar pares na edição Standard. Temas claro/escuro, manuais e Ajuda sincronizados. Atualização e recuperação integrais desde 0.32.5 nas duas edições; incrementais assinados e integridade conferida.
