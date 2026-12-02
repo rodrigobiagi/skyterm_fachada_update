@@ -1,5 +1,9 @@
 # Histórico de distribuição
 
+## 0.33.0 — 01/12/2026
+
+Novo espaço de trabalho: Visão geral com indicadores reais, Inspeções com painel Resumo e menu lateral retrátil. Sem ícone de conta; seção IA na Standard. Temas claro/escuro e funcionalidades de cada edição preservados, incluindo alinhamentos, sobreposição e revisões manuais. Manuais e Ajuda sincronizados. 859 testes e 10 subtestes nos fontes e módulos compilados; nove suítes JavaScript. Atualização e recuperação integral desde 0.32.7 nas duas edições; assinaturas e integridade de 55 incrementais por edição conferidas. Radiometria e delta T revisável permanecem planejados.
+
 ## 0.32.7 — 30/11/2026
 
 Traçados contínuos e segmentação térmica adaptativa nas novas análises Standard; alinhamento estrutural complementar nas duas edições, preservando critérios de qualidade, geometrias humanas e aprovação técnica. Em 13 pares reais, alinhamentos aceitos passaram de 5 para 6; ajuste manual continua necessário nos demais. A amostra RGB ainda não demonstra ganho geral de precisão. Temas claro/escuro, manuais e Ajuda conferidos. Atualização e recuperação integrais desde 0.32.6 e integridade/assinaturas dos incrementais verificadas.
