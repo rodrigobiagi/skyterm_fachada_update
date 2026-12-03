@@ -1,5 +1,20 @@
 # Histórico de distribuição
 
+## 0.34.1 — 03/12/2026
+
+Correções do novo design na revisão e em Fotos da inspeção:
+
+- Sobreposição térmica com controle proporcional de 0 a 100%, usando o alinhamento salvo.
+- Revisão do par adapta título, indicadores e ações à largura de Espaço das imagens (45–75%).
+- Pointer, BBox, Máscara e Traçado são filtros independentes de exibição, com Máscara como padrão. A caixa Exibir duplicada foi removida.
+- Nova ocorrência abre o editor somente por ação explícita; filtros e troca de imagem preservam os preenchimentos e não criam registros.
+- Barra de seleção e ações em lote das fotos permanece no topo durante a rolagem da lista.
+- Botões de salvar, reabrir e rejeitar usam a largura disponível, sem reduzir a fonte; em painéis estreitos, a quebra é organizada.
+
+Regressão direcionada: 175 testes de fontes e módulos compilados, testes JavaScript pertinentes e conferência no Edge de 36 combinações de layout e 16 combinações dos filtros. Alinhamentos, geometrias e revisões humanas preservados nos cenários testados. Manuais e Ajuda sincronizados; seis PDFs (179 páginas) conferidos. Atualização e recuperação integral desde 0.34.0 nas duas edições. Assinaturas e integridade dos pacotes verificadas. Atualizador inalterado; matriz histórica integral não repetida.
+
+Testes com dados sintéticos, sem chamadas pagas de IA ou alteração de instalações operacionais. Radiometria e delta T permanecem planejados separadamente.
+
 ## 0.34.0 — 03/12/2026
 
 Novo design integrado aos fluxos reais de inspeção, revisão e documentação. Menu lateral compacto e retrátil, rolagem interna, Máscaras como exibição inicial, zoom até 700% e editor de ocorrências no mesmo espaço. Cadastro e edição completos, filtro de todas as classificações e contagens do relatório preservados.
