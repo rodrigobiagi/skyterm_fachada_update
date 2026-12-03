@@ -1,5 +1,17 @@
 # Histórico de distribuição
 
+## 0.34.2 — 03/12/2026
+
+Selecione a inspeção clicando na linha para ver seu resumo. O botão Resumo foi removido da lista; a aba Resumo dentro da inspeção permanece.
+
+- Linha selecionada destacada, com acesso por Tab e Enter/Espaço.
+- Abrir inspeção e Excluir inspeção mantêm suas ações independentes.
+- Busca e ordenação preservam a correspondência do resumo; respostas atrasadas não substituem a seleção atual.
+- Nenhuma gravação em cadastros, alinhamentos ou revisões ao selecionar uma linha.
+
+Validação direcionada: 109 testes nos fontes e módulos compilados, dez suítes JavaScript e 12 cenários de interface no Edge. Manuais/Ajuda sincronizados, seis PDFs com 179 páginas conferidas. Atualização e recuperação integral desde a 0.34.1 nas duas edições. Pacotes incrementais assinados e verificados; instaladores completos mantidos localmente.
+
+
 ## 0.34.1 — 03/12/2026
 
 Correções do novo design na revisão e em Fotos da inspeção:
