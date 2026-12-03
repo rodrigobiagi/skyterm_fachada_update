@@ -1,5 +1,15 @@
 # Histórico de distribuição
 
+## 0.34.0 — 03/12/2026
+
+Novo design integrado aos fluxos reais de inspeção, revisão e documentação. Menu lateral compacto e retrátil, rolagem interna, Máscaras como exibição inicial, zoom até 700% e editor de ocorrências no mesmo espaço. Cadastro e edição completos, filtro de todas as classificações e contagens do relatório preservados.
+
+Sobreposição da imagem térmica e projeção da ocorrência são ações distintas. A nova figura adicional RGB + térmica transparente é opcional no relatório; exige alinhamento salvo e atual e projeção conferida/aprovada. Não substitui as fotos ou os contornos. Laudo permanece independente. Alinhamentos, geometrias humanas, decisões e histórico preservados; abrir o painel não recalcula o alinhamento.
+
+Regressão: 877 testes e 10 subtestes tanto nos fontes quanto nos módulos compilados; dez suítes JavaScript; inventário funcional comparado à 0.32.7. Fluxos de cadastro, revisão, projeção, relatório e laudo exercitados com dados sintéticos. APIs de IA simuladas, sem consumo de créditos. Manuais e Ajuda sincronizados; seis PDFs e 179 páginas conferidas. Atualização/recuperação integral 0.33.0 → 0.34.0 → 0.33.0 nas duas edições; assinatura e integridade dos 56 incrementais por edição verificadas. Matriz histórica sem repetição integral, pois o atualizador não mudou.
+
+Radiometria, ΔT revisável e Contornos Térmicos Assistidos permanecem planejados. A transparência é uma figura qualitativa, sem medição de temperatura pelas cores.
+
 ## 0.33.0 — 01/12/2026
 
 Novo espaço de trabalho: Visão geral com indicadores reais, Inspeções com painel Resumo e menu lateral retrátil. Sem ícone de conta; seção IA na Standard. Temas claro/escuro e funcionalidades de cada edição preservados, incluindo alinhamentos, sobreposição e revisões manuais. Manuais e Ajuda sincronizados. 859 testes e 10 subtestes nos fontes e módulos compilados; nove suítes JavaScript. Atualização e recuperação integral desde 0.32.7 nas duas edições; assinaturas e integridade de 55 incrementais por edição conferidas. Radiometria e delta T revisável permanecem planejados.
