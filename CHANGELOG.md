@@ -1,5 +1,17 @@
 # Histórico de distribuição
 
+## 0.34.3 — 03/12/2026
+
+Cadastro da inspeção integrado ao novo visual, com todas as informações e validações preservadas. Galeria documental de até três fotos em Informações dos documentos, com prévia, substituição, remoção, legendas e ordenação.
+
+- Cada ação salva somente a galeria, preservando textos em edição.
+- Fotos e legendas aparecem no relatório e no laudo, na ordem definida.
+- A foto anterior permanece como a primeira; exportação/importação conserva a galeria. Atualize o destino para 0.34.3 ou posterior.
+- Alterações exigem nova conferência documental; documentos emitidos permanecem no histórico.
+- Alinhamentos, geometrias, revisões manuais e funções existentes preservados.
+
+Validação direcionada: 122 testes nos fontes e módulos compilados, dez suítes JavaScript e dez layouts no Edge. Ajuda e seis manuais sincronizados; 181 páginas renderizadas e conferidas. Atualização/recuperação integral desde a 0.34.2 nas duas edições. Incrementais assinados e verificados; instaladores completos mantidos localmente.
+
 ## 0.34.2 — 03/12/2026
 
 Selecione a inspeção clicando na linha para ver seu resumo. O botão Resumo foi removido da lista; a aba Resumo dentro da inspeção permanece.
