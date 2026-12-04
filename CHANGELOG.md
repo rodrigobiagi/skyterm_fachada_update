@@ -1,5 +1,24 @@
 # Histórico de distribuição
 
+## 0.35.0 — 04/12/2026
+
+Termografia Quantitativa e Contornos Térmicos Assistidos, com revisão profissional.
+
+- Novo **Estudo térmico · ΔT e contornos** na revisão: região analisada e referência revisável, temperaturas e ΔT assinado, parâmetros efetivos, salvamento pendente, validação identificada e histórico.
+- Leitura local de R-JPEG DJI compatíveis pelo SDK incluído. Apresentações 640 × 512 e 1280 × 1024, com matriz radiométrica nativa identificada separadamente. Imagens comuns mantêm análise qualitativa; não se estimam temperaturas pelas cores ou pela RGB.
+- Comparação de contornos amplos e locais em múltiplas escalas, com IoU, proporção de área e estabilidade. O profissional escolhe e edita a região. Adicionar uma marcação é uma ação explícita, pendente de revisão, sem substituir geometrias existentes.
+- Relatório e laudo incluem estudos atuais validados nas respectivas seleções elegíveis, com figura térmica A/R, resultados, parâmetros e procedência. Sobreposição transparente e projeções térmicas existentes permanecem independentes.
+- Alinhamentos, máscaras e revisões manuais preservados. Alterações de origem invalidam a atualidade da medição; conflitos de gravação são recusados e rascunhos recebem proteção de saída.
+
+Use o R-JPEG original. A ampliação visual não aumenta a resolução radiométrica; recortes com a mesma proporção não são autenticados pela checagem de dimensões. Referência e parâmetros exigem conferência. Estabilidade não é probabilidade de dano; ΔT não tem limiar diagnóstico universal. A RGB serve à localização, não à medição de temperatura. SAM2 continua desligado por padrão. Não há recuperação automática de rascunhos após falha do computador.
+
+Validação: 292 testes Python nos fontes e nos módulos compilados, 13 suítes JavaScript, dez R-JPEG reais e leitura das duas resoluções nos executáveis das duas edições. Fluxos e layouts conferidos em dados isolados. Seis manuais e Ajuda sincronizados; 187 páginas renderizadas e verificadas. Atualização e recuperação integral **0.34.5 → 0.35.0 → 0.34.5** aprovadas em Standard e Parceiro.
+
+Incrementais assinados para 62 versões de origem por edição. Assinaturas, inventários e conteúdo dos ZIPs conferidos. Atualizador inalterado; bases históricas não receberam repetição da matriz integral de recuperação. Instaladores completos compilados e mantidos localmente.
+
+Atualize pela ferramenta da própria edição, após salvar o trabalho e preparar o backup operacional. Não troque de edição durante a atualização.
+
+
 ## 0.34.5 — 04/12/2026
 
 Proteção de alterações não salvas e ajustes de interface e navegação.
