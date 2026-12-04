@@ -1,5 +1,16 @@
 # Histórico de distribuição
 
+## 0.34.4 — 03/12/2026
+
+Corrigida a inclusão e substituição de JPGs de drone na galeria de Informações dos documentos, incluindo arquivos JPG/MPO. A cópia documental usa a imagem principal e mantém os originais intactos.
+
+- Mantidos até três fotos, 10 MB por arquivo e 25 megapixels.
+- Erros identificam a foto recusada e o motivo; nenhuma inclusão parcial do lote.
+- Textos, legendas, alinhamentos, geometrias e revisões manuais preservados.
+- Relatórios, laudos e intercâmbio mantêm as fotos documentais normalizadas.
+
+Validação direcionada: 119 testes nos fontes e módulos compilados, dez suítes JavaScript e dez layouts no Edge. Fotos DJI 640 × 512, 1280 × 1024 e RGB 4032 × 3024 conferidas. Ajuda e seis manuais sincronizados, com 181 páginas renderizadas. Atualização e recuperação integral desde 0.34.3 nas duas edições; assinatura e integridade de todos os incrementais verificadas. Instaladores completos compilados e mantidos localmente.
+
 ## 0.34.3 — 03/12/2026
 
 Cadastro da inspeção integrado ao novo visual, com todas as informações e validações preservadas. Galeria documental de até três fotos em Informações dos documentos, com prévia, substituição, remoção, legendas e ordenação.
