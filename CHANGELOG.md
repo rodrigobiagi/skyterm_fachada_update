@@ -1,5 +1,23 @@
 # Histórico de distribuição
 
+## 0.34.5 — 04/12/2026
+
+Proteção de alterações não salvas e ajustes de interface e navegação.
+
+- A revisão pede confirmação antes de sair com campos alterados, inclusive em ocorrências fora da seleção visível. Salvar uma ocorrência preserva os rascunhos das demais; sair não salva nem aprova automaticamente.
+- Cadastros e configurações protegidos mantêm a tela aberta quando há nova edição durante o envio, orientando salvar novamente. Falhas mantêm os campos para nova tentativa.
+- Campos técnicos adaptados à largura do painel, mantendo a fonte; filtros e cabeçalhos da lista de inspeções permanecem acessíveis durante a rolagem.
+- Navegação da inspeção e ações de retorno padronizadas; operadores inativos já vinculados recebem identificação explícita, preservando o histórico.
+- Na edição Standard, a seleção de inspeções para treinamento diferencia empreendimentos homônimos por torre, cliente e identificador. Importação de modelos e análise avulsa recebem rótulos visíveis.
+
+Alinhamentos, geometrias, revisões manuais e formatos persistidos preservados. Sem salvamento ou aprovação automática e sem recuperação automática de rascunhos após queda do navegador. Radiometria e delta T revisável não fazem parte desta versão; SAM2 permanece desativado por padrão.
+
+Validação: 161 testes Python, 12 suítes JavaScript e 82 testes de domínio nos módulos compilados; conferência em navegador com dados fictícios. Seis manuais e Ajuda sincronizados, com 181 páginas renderizadas e verificadas. Atualização e recuperação integral 0.34.4 → 0.34.5 → 0.34.4 aprovadas nas duas edições. Instaladores completos compilados e mantidos localmente.
+
+Incrementais assinados para as 61 versões de origem já atendidas, agora incluindo a 0.34.4. Assinaturas, inventários e conteúdo dos ZIPs conferidos. O atualizador permanece inalterado; não foi repetida a matriz integral de recuperação das bases históricas.
+
+Atualize pela ferramenta da própria edição, após salvar o trabalho e preparar o backup operacional. Não troque de edição durante a atualização.
+
 ## 0.34.4 — 03/12/2026
 
 Corrigida a inclusão e substituição de JPGs de drone na galeria de Informações dos documentos, incluindo arquivos JPG/MPO. A cópia documental usa a imagem principal e mantém os originais intactos.
