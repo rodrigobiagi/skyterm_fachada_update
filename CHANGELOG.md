@@ -1,5 +1,13 @@
 # Histórico de distribuição
 
+## 0.35.2 — 04/12/2026
+
+Correção do cabeçalho de Cadastro: estilos de navegação compartilhados, tipografia das ações consistente e status real consultado automaticamente. Falhas da consulta são indicadas e permitem nova tentativa nos indicadores. O formulário permanece disponível e a consulta não salva nem descarta campos.
+
+Proteção das alterações não salvas preservada. Alinhamentos, geometrias, revisões humanas, relatórios e laudos mantidos. Não inclui otimização geral da saída do Cadastro.
+
+Validação: 300 testes nos fontes e 300 com módulos compilados, 14 suítes JavaScript, comparação visual/responsiva e navegação isolada. Seis manuais e Ajuda sincronizados; 189 páginas renderizadas e conferidas. Atualização/recuperação integral **0.35.1 → 0.35.2 → 0.35.1** em Standard e Parceiro. Atualizador inalterado; assinaturas, inventários e conteúdo de todos os incrementais verificados. Instaladores completos mantidos localmente.
+
 ## 0.35.1 — 04/12/2026
 
 Padronização das inspeções e comunicação da cobertura da projeção térmica.
