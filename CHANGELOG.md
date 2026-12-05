@@ -1,5 +1,19 @@
 # Histórico de distribuição
 
+## 0.35.1 — 04/12/2026
+
+Padronização das inspeções e comunicação da cobertura da projeção térmica.
+
+- Cabeçalho compartilhado pelas seis abas; Etapas da inspeção em caixa separada no Resumo.
+- Aba **Informações complementares**, preservando campos, galeria de até três fotos e links existentes.
+- Rodapé institucional consistente nas páginas, com identidade white label configurada.
+- Cobertura do alinhamento automático visível na térmica: limite verde tracejado, parte da máscara fora da área em vermelho e código legível da ocorrência. Atalho para referências manuais ao redor da região.
+- Recalcular exige nova conferência do conjunto e conserva o histórico. Consultar a cobertura não altera geometrias, aprovações ou critérios de inclusão nos documentos.
+
+A otimização da demora ao sair do Cadastro foi adiada. A proteção dos rascunhos permanece. Alinhamentos antigos sem domínio salvo e origens desatualizadas não mostram a cobertura automática.
+
+Validação: 296 testes Python nos fontes e módulos compilados, 13 suítes JavaScript e conferência da navegação em ambiente isolado. Seis manuais e Ajuda sincronizados; 187 páginas renderizadas e revisadas. Atualização/recuperação integral **0.35.0 → 0.35.1 → 0.35.0** em Standard e Parceiro. Atualizador inalterado, sem repetir a matriz histórica integral. Pacotes assinados e integridade conferidos; instaladores completos mantidos localmente.
+
 ## 0.35.0 — 04/12/2026
 
 Termografia Quantitativa e Contornos Térmicos Assistidos, com revisão profissional.
