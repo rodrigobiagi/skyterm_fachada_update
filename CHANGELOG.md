@@ -1,5 +1,11 @@
 # Histórico de distribuição
 
+## 0.36.1 — 07/12/2026
+
+Salvar uma ocorrência nova ou editada preserva os filtros de exibição escolhidos na revisão, na RGB e na térmica. Pointer e BBox não são reativados automaticamente. Alinhamentos, geometrias e revisões humanas preservados.
+
+Testes pertinentes aprovados, manuais e Ajuda sincronizados. Atualização e recuperação desde a 0.36.0 verificadas nas duas edições. Incrementais assinados, manuais e integridade; instaladores completos permanecem locais.
+
 ## 0.36.0 — 07/12/2026
 
 Consumo de IA por chamada, estimativas de custo com tarifas e conversão versionadas, comparação oficial antes de aplicar e inventário controlado de armazenamento. Primeira reclassificação de Anomalia térmica da IA sem justificativa obrigatória; mudanças seguintes mantêm a exigência e o histórico. Alinhamentos, revisões humanas e documentos preservados.
