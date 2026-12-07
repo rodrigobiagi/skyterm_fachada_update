@@ -1,5 +1,11 @@
 # Histórico de distribuição
 
+## 0.36.0 — 07/12/2026
+
+Consumo de IA por chamada, estimativas de custo com tarifas e conversão versionadas, comparação oficial antes de aplicar e inventário controlado de armazenamento. Primeira reclassificação de Anomalia térmica da IA sem justificativa obrigatória; mudanças seguintes mantêm a exigência e o histórico. Alinhamentos, revisões humanas e documentos preservados.
+
+Configure cotação, spread e IOF em Consumo e custos. Métricas antigas ausentes não equivalem a zero. Atualização e recuperação desde a 0.35.2 verificadas nas duas edições. Pacotes incrementais assinados, manuais e integridade; instaladores completos permanecem locais.
+
 ## 0.35.2 — 04/12/2026
 
 Correção do cabeçalho de Cadastro: estilos de navegação compartilhados, tipografia das ações consistente e status real consultado automaticamente. Falhas da consulta são indicadas e permitem nova tentativa nos indicadores. O formulário permanece disponível e a consulta não salva nem descarta campos.

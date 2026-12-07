@@ -5,7 +5,7 @@ O código-fonte é mantido em repositório privado independente.
 
 ## Estado
 
-Versão atual: **0.35.2**, disponível para [Standard](https://github.com/rodrigobiagi/skyterm_fachada_update/releases/tag/standard-v0.35.2) e [Parceiro](https://github.com/rodrigobiagi/skyterm_fachada_update/releases/tag/partner-v0.35.2).
+Versão atual: **0.36.0**, disponível para [Standard](https://github.com/rodrigobiagi/skyterm_fachada_update/releases/tag/standard-v0.36.0) e [Parceiro](https://github.com/rodrigobiagi/skyterm_fachada_update/releases/tag/partner-v0.36.0).
 
 As releases publicadas identificam a versão de destino, a edição e as versões de origem compatíveis.
 
