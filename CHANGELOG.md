@@ -1,5 +1,11 @@
 # Histórico de distribuição
 
+## 0.36.2 — 07/12/2026
+
+Corrigida a edição de provedor e modelo nas tarifas: o vínculo anterior é desativado e uma nova vigência é criada, com confirmação para destino já cadastrado. Validação de provedor/modelo/fonte, desativação sem apagar histórico e correção auditada das inconsistências reconhecidas, incluindo GPT-5.6 Luna com preços oficiais verificados.
+
+Custos e chamadas anteriores não são recalculados. Tarifas manuais coerentes, alinhamentos, geometrias, revisões humanas e proteção de alterações não salvas preservados. Testes pertinentes nos fontes, nos módulos de contabilização dos executáveis finais e na interface aprovados. Manuais e Ajuda sincronizados; atualização e recuperação desde a 0.36.1 verificadas nas duas edições. Instaladores completos permanecem locais.
+
 ## 0.36.1 — 07/12/2026
 
 Salvar uma ocorrência nova ou editada preserva os filtros de exibição escolhidos na revisão, na RGB e na térmica. Pointer e BBox não são reativados automaticamente. Alinhamentos, geometrias e revisões humanas preservados.
